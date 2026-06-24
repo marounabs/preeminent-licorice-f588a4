@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Maroun Abi Saad | Portfolio</title>
+  <!-- Using friendly fonts to make the page look modern and cheerful -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    /* Reset margins and paddings so everything looks neat */
+    * {margin:0; padding:0; box-sizing:border-box;}
+
+    /* Soft background with light gradient for a cheerful vibe */
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+      color: #333;
+    }
+
+    /* Header stays on top, with my name and navigation links */
+    header {
+      background: #4CAF50; /* green for life and positivity */
+      color: #fff;
+      padding: 1rem 2rem;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      display:flex; justify-content:space-between; align-items:center;
+      box-shadow:0 2px 6px rgba(0,0,0,0.2);
+    }
+    header h1 {font-family:'Poppins'; font-size:1.5rem;}
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover {color:#ffd700;} /* gold highlight when hovering */
+
+    /* Sections are spaced nicely with padding */
+    section {
+      padding: 6rem 2rem 3rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      font-family:'Poppins';
+      color:#4CAF50;
+      margin-bottom:1rem;
+      text-align:center;
+    }
+
+    /* Profile picture styled with a circle and shadow */
+    #about img {
+      width:150px; border-radius:50%; display:block; margin:1rem auto;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    /* Skills shown in a grid with hover animation */
+    .skills-grid {
+      display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+      gap:1rem; margin-top:1rem;
+    }
+    .skill {
+      background:#fff; padding:1rem; border-radius:8px; text-align:center;
+      box-shadow:0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .skill:hover {transform:scale(1.05);} /* grows slightly when hovered */
+
+    /* Projects styled as cards */
+    .project-card {
+      background:#fff; padding:1rem; margin:1rem 0; border-radius:8px;
+      box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    /* Contact form inputs styled simply */
+    form input, form textarea, form button {
+      width:100%; margin:0.5rem 0; padding:0.7rem;
+      border:1px solid #ccc; border-radius:5px;
+    }
+    form button {
+      background:#4CAF50; color:#fff; font-weight:600; cursor:pointer;
+      transition: background 0.3s;
+    }
+    form button:hover {background:#45a049;}
+
+    .social-links {text-align:center; margin-top:1rem;}
+    .social-links a {
+      color:#4CAF50; margin:0 10px; text-decoration:none; font-weight:600;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header with my name and navigation -->
+  <header>
+    <h1>Maroun Abi Saad</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About section with photo and short bio -->
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="profilePic.jpg" alt="Maroun Abi Saad">
+    <p style="text-align:center; max-width:700px; margin:auto;">
+      I’m a Computer Science student at Arab Open University (GPA 3.23), passionate about web development, creative digital projects, and football content creation. With experience in teaching, event operations, and design, I blend technical skills with creativity to build engaging experiences.
+    </p>
+  </section>
+
+  <!-- Skills section with grid layout -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">HTML / CSS / JavaScript</div>
+      <div class="skill">Java, Python</div>
+      <div class="skill">C, C++, C#</div>
+      <div class="skill">Arduino Projects</div>
+      <div class="skill">Adobe Photoshop & Illustrator</div>
+      <div class="skill">Video Editing (Premiere, Capcut)</div>
+      <div class="skill">Digital Marketing</div>
+    </div>
+  </section>
+
+  <!-- Projects section with cards -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Football YouTube Channel</h3>
+      <p>Producing diverse football content: match coverage, fan culture, history, and interactive games.</p>
+    </div>
+    <div class="project-card">
+      <h3>Arduino Medical Box</h3>
+      <p>Designed a radial-compartment medical box powered by Arduino for organized medication management.</p>
+    </div>
+    <div class="project-card">
+      <h3>Creative Web Pages</h3>
+      <p>Built romantic lyric pages, verse accordions, and interactive websites blending poetry with code.</p>
+    </div>
+  </section>
+
+  <!-- Contact section with mailto form -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <form action="mailto:abisaadmaroun@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" rows="5"></textarea>
+      <button type="submit">Send Email</button>
+    </form>
+    <div class="social-links">
+      <a href="mailto:abisaadmaroun@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/maroun-abi-saad-239604419/" target="_blank">LinkedIn</a>
+      <a href="https://github.com/marounabs/marounabs.git" target="_blank">GitHub</a>
+    </div>
+    <p style="text-align:center; margin-top:0.5rem;">📞 +961 81989181 | 📍 Mount Lebanon, Biaqout</p>
+  </section>
+
+  <script>
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        document.querySelector(link.getAttribute('href'))
+          .scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
